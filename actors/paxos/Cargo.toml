@@ -1,0 +1,10 @@
+[package]
+name = "actors_paxos"
+version = "0.1.0"
+edition = "2021"
+
+[package.metadata.verus]
+verify = true
+
+[dependencies]
+vstd = "0.0.0-2026-01-04-0057"
